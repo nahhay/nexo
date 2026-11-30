@@ -166,6 +166,19 @@ NEXO's development repository has a reproducible test suite, a local benchmark a
 - **Where the saving comes from:** almost all of it comes from one long Maven run (−53%). Without that task, the difference was 0.10%.
 - **What to expect:** savings when your sessions produce long, successful build or test logs, and little otherwise.
 
+### One practical test — Java bug fixing (NEXO 0.7.0)
+
+Two independent copies of the same three-class Java project, with identical logic bugs, were given to Claude Code. Both runs fixed all reported issues.
+
+| Metric | Without NEXO | With NEXO |
+|---|---:|---:|
+| Estimated API-equivalent cost | US$ 0.43 | US$ 0.39 |
+| Output tokens | ~9,500 | 7,998 |
+| Execution time | ~71 s | ~90 s |
+| Bug fixes | Completed | Completed |
+
+**Observed difference: 9.3% lower estimated cost with NEXO.** This was a single-pair comparison, not a controlled multi-run benchmark; results may vary. The NEXO run took longer.
+
 ## Requirements, compatibility and limitations
 
 | Platform | Status |
@@ -272,6 +285,19 @@ Os dados locais (`~/.nexo` e as pastas `.nexo/` dos projetos) ficam até você a
 **Resultados:**
 - **Testes:** 174/174 na suíte de desenvolvimento (Windows 10).
 - **A/B real:** na versão **0.6.4** (153 execuções, Sonnet), o custo estimado foi 5,17% menor, com a mesma qualidade. Quase tudo veio de uma tarefa Maven longa; sem ela, a diferença foi de 0,10%.
+
+### Um dos testes práticos — Correção de código Java (NEXO 0.7.0)
+
+Em duas cópias independentes do mesmo projeto Java, com três classes e erros idênticos, o Claude Code corrigiu todos os problemas nas duas execuções.
+
+| Métrica | Sem NEXO | Com NEXO |
+|---|---:|---:|
+| Custo API equivalente estimado | US$ 0,43 | US$ 0,39 |
+| Tokens de saída | ~9.500 | 7.998 |
+| Tempo de execução | ~71 s | ~90 s |
+| Correções | Concluídas | Concluídas |
+
+**Diferença observada: 9,3% menos custo estimado com NEXO.** Foi uma comparação inicial de duas execuções, não um benchmark com múltiplas repetições; os resultados podem variar. A execução com NEXO levou mais tempo.
 
 **Compatibilidade:**
 - testado no Windows 10;
