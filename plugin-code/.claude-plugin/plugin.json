@@ -1,0 +1,23 @@
+{
+  "name": "nexo",
+  "displayName": "NEXO — Context Optimization for Claude Code",
+  "version": "0.7.0",
+  "description": "Compacts long, repetitive Bash/PowerShell logs while keeping errors, stack traces, summaries and a recoverable original. Silent when there is nothing to save.",
+  "author": {
+    "name": "Nathaly Alencar",
+    "url": "https://github.com/nahhay"
+  },
+  "homepage": "https://github.com/nahhay/nexo",
+  "repository": "https://github.com/nahhay/nexo",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "context",
+    "tokens",
+    "logs",
+    "compaction",
+    "claude-code"
+  ],
+  "engines": {
+    "claude-code": ">=2.1.330"
+  }
+}
