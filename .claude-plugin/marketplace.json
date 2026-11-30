@@ -1,0 +1,18 @@
+{
+  "name": "nexo",
+  "description": "NEXO — Context Optimization for Claude Code",
+  "owner": {
+    "name": "Nathaly Alencar",
+    "url": "https://github.com/nahhay"
+  },
+  "plugins": [
+    {
+      "name": "nexo",
+      "source": "./plugin-code",
+      "description": "Compacts long, repetitive Bash/PowerShell logs while keeping errors, stack traces, summaries and a recoverable original; exact identifier location and on-demand symbol navigation.",
+      "category": "productivity",
+      "homepage": "https://github.com/nahhay/nexo",
+      "license": "PolyForm-Noncommercial-1.0.0"
+    }
+  ]
+}
